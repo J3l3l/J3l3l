@@ -52,4 +52,10 @@ When I'm not staring at my IDE, you'll probably find me...
   </picture>
 </p>
 
+### 🤝 Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmadzirak/"><img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Zirak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=120&section=footer" />
