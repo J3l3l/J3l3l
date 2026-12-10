@@ -18,10 +18,35 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Computer Science + Mathematics student at the **University of Memphis** (May 2027)
-- 🔐 Spent ~2 years as an **IAM security analyst** and before that did tech support — I like building things that are secure *and* easy to use
-- 🌱 Currently building my **personal portfolio site** and getting deeper into full-stack web development
-- 🎯 Looking for **software engineering internships and new-grad roles**
+```ruby
+class Jalal < Developer
+  def initialize
+    @name     = "Ahmad Jalal Zirak"
+    @home     = "Memphis, TN 🎸"
+    @studying = ["Computer Science", "Mathematics"]  # University of Memphis, May 2027
+    @past     = {
+      tech_support: "FedEx (contract)",
+      iam_analyst:  "Raymond James (contract, ~2 yrs)"
+    }
+  end
+
+  def origin_story
+    "Spent two years deciding who gets through the door. Now I build the house."
+  end
+
+  def favorite_bugs
+    ["Turbo Drive silently eating my JavaScript", "merge conflicts at 2 a.m."]
+  end
+
+  def currently
+    "building my portfolio site and shipping full-stack projects"
+  end
+
+  def looking_for
+    "SWE internships & new-grad roles — let's talk"
+  end
+end
+```
 
 ### 🛠️ Tech I work with
 
