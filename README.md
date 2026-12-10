@@ -18,43 +18,16 @@
 
 ### 🧑‍💻 About me
 
-```ruby
-class Jalal < Developer
-  def initialize
-    @name     = "Ahmad Jalal Zirak"
-    @home     = "Memphis, TN 🎸"
-    @studying = ["Computer Science", "Mathematics"]  # University of Memphis, May 2027
-    @past     = {
-      tech_support: "FedEx (contract)",
-      iam_analyst:  "Raymond James (contract, ~2 yrs)"
-    }
-  end
+I'm a Computer Science + Math student at the **University of Memphis** (May 2027). I spent two years as an IAM security analyst deciding who gets through the door — now I'd rather build the house. Before that, I did tech support on a FedEx contract.
 
-  def origin_story
-    "Spent two years deciding who gets through the door. Now I build the house."
-  end
+These days I build full-stack apps with Rails and Python, and I'm working on my portfolio site. I'm looking for **software engineering internships and new-grad roles**.
 
-  def favorite_bugs
-    ["Turbo Drive silently eating my JavaScript", "merge conflicts at 2 a.m."]
-  end
+**When I'm not coding:**
 
-  def currently
-    "building my portfolio site and shipping full-stack projects"
-  end
-
-  def off_the_clock
-    {
-      pitch:      "⚽ soccer — playing it, watching it, arguing about it",
-      controller: "🎮 video games",
-      screen:     "🌸 anime — one more episode, every time"
-    }
-  end
-
-  def looking_for
-    "SWE internships & new-grad roles — let's talk"
-  end
-end
-```
+- ⚽ Soccer — playing it, watching it, arguing about it
+- 🎮 Video games
+- 🌸 Anime — one more episode, every time
+- 🐛 Favorite bug so far: Turbo Drive silently eating my JavaScript
 
 ### 🛠️ Tech I work with
 
