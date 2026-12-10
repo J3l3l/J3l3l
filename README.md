@@ -42,6 +42,14 @@ class Jalal < Developer
     "building my portfolio site and shipping full-stack projects"
   end
 
+  def off_the_clock
+    {
+      pitch:      "⚽ soccer — playing it, watching it, arguing about it",
+      controller: "🎮 video games",
+      screen:     "🌸 anime — one more episode, every time"
+    }
+  end
+
   def looking_for
     "SWE internships & new-grad roles — let's talk"
   end
