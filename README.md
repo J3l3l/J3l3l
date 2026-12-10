@@ -36,7 +36,7 @@
 | [**Client-Server Chat App**](https://github.com/J3l3l/Client-Server-Chat-Application-) | Real-time chat with WebSockets, auto-assigned users/avatars, and self-deleting temporary messages | Python · Flask-SocketIO · JS |
 | [**Film Festival Manager**](https://github.com/J3l3l/Film-festival-management-system) | Rails app with films & directors dashboards and live search/filter written in vanilla JS | Rails 7 · PostgreSQL · JS |
 | **RedactQC** *(Team Incognito Mode — capstone)* | Document-redaction QA tool for the Shelby County Clerk's Office — I built most of the Electron frontend and helped with the spaCy/GLiNER NLP side | Electron · Vite · FastAPI · Python |
-| **IShowCode** *(team project, COMP 4081)* | Social media app with posts, hashtags, likes, follows, and an admin reporting dashboard — I built direct messaging, mentions, and notifications | Rails · PostgreSQL · Devise · RSpec |
+| **IShowCode** *(team project, COMP 4081)* | Recipe-sharing social app — I built recipe creation with drag-and-drop photo upload, recipe search, meal types, an admin reporting dashboard, direct messaging, and notifications & mentions; also merged and integrated most of the team's PRs | Rails · PostgreSQL · Devise · JS |
 
 ### 🐍 Contribution snake
 
