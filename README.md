@@ -25,7 +25,7 @@ These days I build full-stack apps with Rails and Python and I'm working on my p
 When I'm not staring at my IDE, you'll probably find me...
 
 - ⚽ Playing or watching soccer (and arguing about it)
-- 🎮 Gaming: Valorant, Kingdom Come: Deliverance, PUBG
+- 🎮 Gaming: Valorant, Kingdom Come: Deliverance, PUBG, etc.
 - 🌸 Watching anime, always "just one more episode"
 
 ### 🛠️ Tech I work with
