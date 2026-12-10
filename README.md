@@ -18,7 +18,7 @@
 
 ### 🧑‍💻 About me
 
-I'm a Computer Science and Math student at the **University of Memphis** (May 2027). I spent two years as an IAM security analyst deciding who gets through the door, and now I'd rather build the house. Before that, I did tech support on a FedEx contract.
+I'm a Computer Science and Math student at the **University of Memphis** (May 2027). I spent two years in identity and access security at Raymond James, so I always think about how something could break before I ship it. Before that, I did tech support on a FedEx contract.
 
 These days I build full-stack apps with Rails and Python and I'm working on my portfolio site. I'm open to **internships and new-grad roles in software engineering, data, AI, and cybersecurity**.
 
