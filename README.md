@@ -38,17 +38,6 @@
 | **RedactQC** *(Team Incognito Mode — capstone)* | Document-redaction QA tool for the Shelby County Clerk's Office — I built most of the Electron frontend and helped with the spaCy/GLiNER NLP side | Electron · Vite · FastAPI · Python |
 | **IShowCode** *(team project, COMP 4081)* | Social media app with posts, hashtags, likes, follows, and an admin reporting dashboard — I built direct messaging, mentions, and notifications | Rails · PostgreSQL · Devise · RSpec |
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=J3l3l&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J3l3l&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=J3l3l&theme=tokyonight&hide_border=true" />
-</p>
-
 ### 🐍 Contribution snake
 
 <p align="center">
