@@ -18,15 +18,15 @@
 
 ### 🧑‍💻 About me
 
-I'm a Computer Science and Math student at the **University of Memphis** (May 2027). I spent two years in identity and access security at Raymond James, so I always think about how something could break before I ship it. Before that, I did tech support on a FedEx contract.
+I'm a Computer Science and Mathematics student at the **University of Memphis** ('27) who enjoys turning ideas into working software. With a background in enterprise cybersecurity and IT, I approach development with both functionality and security in mind.
 
 These days I build full-stack apps with Rails and Python and I'm working on my portfolio site. I'm open to **internships and new-grad roles in software engineering, data, AI, and cybersecurity**.
 
-**When I'm not coding:**
+When I'm not staring at my IDE, you'll probably find me...
 
-- ⚽ Soccer: playing it, watching it, arguing about it
-- 🎮 Video games: Valorant, Kingdom Come: Deliverance, PUBG
-- 🌸 Anime, always one more episode
+- ⚽ Playing or watching soccer (and arguing about it)
+- 🎮 Gaming: Valorant, Kingdom Come: Deliverance, PUBG
+- 🌸 Watching anime, always "just one more episode"
 
 ### 🛠️ Tech I work with
 
