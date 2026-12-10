@@ -1,10 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=200&section=header&text=Ahmad%20Jalal%20Zirak&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20in%20the%20making&descAlignY=56&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=200&section=header&text=Ahmad%20Jalal%20Zirak&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20%C2%B7%20Data%20%C2%B7%20AI%20%C2%B7%20Security&descAlignY=56&descSize=18" />
 
 <h1 align="center">Hi, I'm Jalal 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=CS+%2B+Math+%40+University+of+Memphis;Full-stack+dev+%E2%80%94+Rails%2C+Python%2C+JavaScript;Looking+for+SWE+internships+%26+new-grad+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=CS+%2B+Math+%40+University+of+Memphis;Full-stack+dev%3A+Rails%2C+Python%2C+JavaScript;Open+to+SWE%2C+data%2C+AI+%26+security+roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,16 +18,15 @@
 
 ### 🧑‍💻 About me
 
-I'm a Computer Science + Math student at the **University of Memphis** (May 2027). I spent two years as an IAM security analyst deciding who gets through the door — now I'd rather build the house. Before that, I did tech support on a FedEx contract.
+I'm a Computer Science and Math student at the **University of Memphis** (May 2027). I spent two years as an IAM security analyst deciding who gets through the door, and now I'd rather build the house. Before that, I did tech support on a FedEx contract.
 
-These days I build full-stack apps with Rails and Python, and I'm working on my portfolio site. I'm looking for **software engineering internships and new-grad roles**.
+These days I build full-stack apps with Rails and Python and I'm working on my portfolio site. I'm open to **internships and new-grad roles in software engineering, data, AI, and cybersecurity**.
 
 **When I'm not coding:**
 
-- ⚽ Soccer — playing it, watching it, arguing about it
-- 🎮 Video games
-- 🌸 Anime — one more episode, every time
-- 🐛 Favorite bug so far: Turbo Drive silently eating my JavaScript
+- ⚽ Soccer: playing it, watching it, arguing about it
+- 🎮 Video games: Valorant, Kingdom Come: Deliverance, PUBG
+- 🌸 Anime, always one more episode
 
 ### 🛠️ Tech I work with
 
@@ -41,8 +40,8 @@ These days I build full-stack apps with Rails and Python, and I'm working on my 
 |---|---|---|
 | [**Client-Server Chat App**](https://github.com/J3l3l/Client-Server-Chat-Application-) | Real-time chat with WebSockets, auto-assigned users/avatars, and self-deleting temporary messages | Python · Flask-SocketIO · JS |
 | [**Film Festival Manager**](https://github.com/J3l3l/Film-festival-management-system) | Rails app with films & directors dashboards and live search/filter written in vanilla JS | Rails 7 · PostgreSQL · JS |
-| **RedactQC** *(Team Incognito Mode — capstone)* | Document-redaction QA tool for the Shelby County Clerk's Office — I built most of the Electron frontend and helped with the spaCy/GLiNER NLP side | Electron · Vite · FastAPI · Python |
-| **IShowCode** *(team project, COMP 4081)* | Recipe-sharing social app — I built recipe creation with drag-and-drop photo upload, recipe search, meal types, an admin reporting dashboard, direct messaging, and notifications & mentions; also merged and integrated most of the team's PRs | Rails · PostgreSQL · Devise · JS |
+| **RedactQC** *(Team Incognito Mode, capstone)* | Document-redaction QA tool for the Shelby County Clerk's Office. I built most of the Electron frontend and helped with the spaCy/GLiNER NLP side | Electron · Vite · FastAPI · Python |
+| **IShowCode** *(team project, COMP 4081)* | Recipe-sharing social app. I built recipe creation with drag-and-drop photo upload, recipe search, meal types, an admin reporting dashboard, direct messaging, and notifications & mentions; also merged and integrated most of the team's PRs | Rails · PostgreSQL · Devise · JS |
 
 ### 🐍 Contribution snake
 
